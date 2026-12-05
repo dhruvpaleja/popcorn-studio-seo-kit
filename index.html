@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POPCORN studio pages: SEO/AEO fix kit (concept)</title><meta name="robots" content="noindex">
+<style>
+:root{--orange:#FF5B23;--ink:#0C0C11;--cream:#FCEED1;--cream2:#F4E2BD;--line:#E5CFA0;--mute:#7A6A52}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 22px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:.2em 0;letter-spacing:-.02em}h2{margin-top:2.2em;font-size:24px}
+.tag{display:inline-block;background:var(--orange);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:24px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{display:block;font-size:30px;color:var(--orange)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #eee;padding:10px 8px;vertical-align:top;text-align:left}th{background:var(--cream)}
+.bad{color:#b23a12;text-decoration:line-through;text-decoration-color:#b23a1266}
+pre{background:#0C0C11;color:#FCEED1;padding:16px;border-radius:14px;overflow:auto;font-size:12.5px}
+code{font-family:ui-monospace,Consolas,monospace}small{color:var(--mute)}
+.box{border-left:4px solid var(--orange);background:var(--cream);padding:14px 18px;border-radius:0 12px 12px 0}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:24px 22px;text-align:center}
+</style></head><body>
+<header><div class="wrap"><span class="tag">Concept · checked 5 Dec 2026</span>
+<h1>Your 15 studio pages are invisible to Google and ChatGPT</h1>
+<p>POPCORN's strongest pages (Lip Sync, Podcast Studio, Star Cast...) all ship the homepage's title and description, and none of them are in the sitemap. Here's what I found on popcornstudio.ai and a drop-in fix.</p></div></header>
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>15 / 15</b>studio pages reuse the homepage &lt;title&gt; and meta description</div>
+<div class="stat"><b>0</b>studio pages in sitemap.xml (it lists 12 URLs: home, blog, legal)</div>
+<div class="stat"><b>0</b>JSON-LD blocks, canonical or hreflang tags on the home and studio pages</div>
+<div class="stat"><b>404</b>for <code>/llms.txt</code> and for <code>/ar</code> (while <code>/ar/blog</code> works)</div>
+</div>
+<div class="box">Why it matters: "Arabic AI lip sync" and "AI video in Gulf dialect" are searches POPCORN is built to win. Right now Google sees one page title 16 times, so it picks the homepage and the Lip Sync page has little chance to rank on its own. AI answer engines (ChatGPT, Perplexity, Gemini) lean on sitemaps, structured data and llms.txt to work out what a product does.</div>
+
+<h2>1 · A unique title and description per studio</h2>
+<table><tr><th>Page</th><th>Studio</th><th>Today</th><th>Suggested</th></tr><tr><td><code>/studios/video</code></td><td>Video Studio</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Video Studio: Seedance 2.5, Kling 3, Wan 3.0 in one place | POPCORN</b><br><small>Generate cinematic AI video with 18 models. Pick lens, camera move, lighting and cast, in English or Arabic dialects.</small></td></tr>
+<tr><td><code>/studios/video/lip-sync</code></td><td>Lip Sync</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>Arabic AI Lip Sync in Any Dialect | POPCORN</b><br><small>Upload a clip and a script. Anyone in it speaks your lines in Gulf, Egyptian, Levantine or Moroccan Arabic, with a voice you pick.</small></td></tr>
+<tr><td><code>/studios/video/podcast</code></td><td>Podcast Studio</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Podcast Studio: Hosts, Set and Script | POPCORN</b><br><small>Pick your hosts, set and script and POPCORN shoots the whole video podcast episode, in Arabic or English.</small></td></tr>
+<tr><td><code>/studios/video/kroma</code></td><td>Kroma</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>Kroma: Change Cast, Place or Look, Keep the Motion | POPCORN</b><br><small>Keep your shot's motion and voice. Swap the cast, location, light or style with AI.</small></td></tr>
+<tr><td><code>/studios/video/video-edit</code></td><td>Video Edit</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Video Edit: Change the Person, Place or Light | POPCORN</b><br><small>Edit any clip with AI. Change who is in it, where it happens or how it is lit, and keep the original motion.</small></td></tr>
+<tr><td><code>/studios/video/upscale</code></td><td>4K Upscale</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI 4K Video Upscaler | POPCORN</b><br><small>Make any AI clip sharper in 4K without generating it again.</small></td></tr>
+<tr><td><code>/studios/video/motion-cast</code></td><td>Motion Control</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Motion Control: You Act, Your Character Performs | POPCORN</b><br><small>Record yourself and your AI character performs the same movement.</small></td></tr>
+<tr><td><code>/studios/image</code></td><td>Image Studio</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Image Studio: Nano Banana 2, Seedream 5, GPT Image | POPCORN</b><br><small>Make and edit stills with 7 image models and keep the same face in every shot.</small></td></tr>
+<tr><td><code>/studios/image/star-cast</code></td><td>Star Cast</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>Create a Consistent AI Character | POPCORN</b><br><small>Build one ultra-real character and reuse the same face across every video and image tool.</small></td></tr>
+<tr><td><code>/studios/image/scene-cast</code></td><td>Scene Cast</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Scene and Location Builder | POPCORN</b><br><small>Build a location once, then drag props and cast into it for every shot.</small></td></tr>
+<tr><td><code>/studios/image/prop-cast</code></td><td>Prop Cast</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>Reusable AI Props for Your Scenes | POPCORN</b><br><small>Create props and objects once and reuse them across scenes.</small></td></tr>
+<tr><td><code>/studios/image/storyboard</code></td><td>Storyboard</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Storyboard Generator | POPCORN</b><br><small>Turn an idea into a shot-by-shot storyboard sheet in minutes.</small></td></tr>
+<tr><td><code>/studios/image/manga</code></td><td>Anime Studio</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Anime Character and Photo-to-Anime Studio | POPCORN</b><br><small>Turn a photo into anime, design an original character and lock its look in a reference sheet.</small></td></tr>
+<tr><td><code>/studios/audio</code></td><td>Audio Studio</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Voice in Arabic Dialects and English | POPCORN</b><br><small>Turn scripts into natural voiceover in Arabic dialects, MSA and English.</small></td></tr>
+<tr><td><code>/studios/audio/voice-cast</code></td><td>Voice Cast</td><td><span class='bad'>POPCORN — AI Video for Filmmakers &amp; Production Houses</span></td><td><b>AI Voice Cast: Pick a Voice for Every Character | POPCORN</b><br><small>Choose and reuse voices for each character in your production.</small></td></tr></table>
+
+<h2>2 · Next.js: per-route metadata (App Router)</h2>
+<pre>// app/studios/[...slug]/layout.tsx  (or each studio's page.tsx)
+const META = {
+  "video": { title: "AI Video Studio: Seedance 2.5, Kling 3, Wan 3.0 in one place | POPCORN", description: "Generate cinematic AI video with 18 models. Pick lens, camera move, lighting and cast, in English or Arabic dialects." },
+  "video/lip-sync": { title: "Arabic AI Lip Sync in Any Dialect | POPCORN", description: "Upload a clip and a script. Anyone in it speaks your lines in Gulf, Egyptian, Levantine or Moroccan Arabic, with a voice you pick." },
+  "video/podcast": { title: "AI Podcast Studio: Hosts, Set and Script | POPCORN", description: "Pick your hosts, set and script and POPCORN shoots the whole video podcast episode, in Arabic or English." },
+  "video/kroma": { title: "Kroma: Change Cast, Place or Look, Keep the Motion | POPCORN", description: "Keep your shot's motion and voice. Swap the cast, location, light or style with AI." },
+  "video/video-edit": { title: "AI Video Edit: Change the Person, Place or Light | POPCORN", description: "Edit any clip with AI. Change who is in it, where it happens or how it is lit, and keep the original motion." },
+  "video/upscale": { title: "AI 4K Video Upscaler | POPCORN", description: "Make any AI clip sharper in 4K without generating it again." },
+  "video/motion-cast": { title: "AI Motion Control: You Act, Your Character Performs | POPCORN", description: "Record yourself and your AI character performs the same movement." },
+  "image": { title: "AI Image Studio: Nano Banana 2, Seedream 5, GPT Image | POPCORN", description: "Make and edit stills with 7 image models and keep the same face in every shot." },
+  "image/star-cast": { title: "Create a Consistent AI Character | POPCORN", description: "Build one ultra-real character and reuse the same face across every video and image tool." },
+  "image/scene-cast": { title: "AI Scene and Location Builder | POPCORN", description: "Build a location once, then drag props and cast into it for every shot." },
+  "image/prop-cast": { title: "Reusable AI Props for Your Scenes | POPCORN", description: "Create props and objects once and reuse them across scenes." },
+  "image/storyboard": { title: "AI Storyboard Generator | POPCORN", description: "Turn an idea into a shot-by-shot storyboard sheet in minutes." },
+  "image/manga": { title: "AI Anime Character and Photo-to-Anime Studio | POPCORN", description: "Turn a photo into anime, design an original character and lock its look in a reference sheet." },
+  "audio": { title: "AI Voice in Arabic Dialects and English | POPCORN", description: "Turn scripts into natural voiceover in Arabic dialects, MSA and English." },
+  "audio/voice-cast": { title: "AI Voice Cast: Pick a Voice for Every Character | POPCORN", description: "Choose and reuse voices for each character in your production." },
+};
+export async function generateMetadata({ params }) {
+  const key = params.slug.join("/");
+  const m = META[key];
+  return {
+    title: m.title, description: m.description,
+    alternates: { canonical: `/studios/${key}`, languages: { en: `/studios/${key}`, ar: `/ar/studios/${key}` } },
+    openGraph: { title: m.title, description: m.description, url: `https://popcornstudio.ai/studios/${key}` },
+  };
+}</pre>
+
+<h2>3 · Add the studios to sitemap.xml</h2>
+<pre>  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/lip-sync&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/podcast&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/kroma&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/video-edit&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/upscale&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/video/motion-cast&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image/star-cast&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image/scene-cast&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image/prop-cast&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image/storyboard&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/image/manga&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/audio&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://popcornstudio.ai/studios/audio/voice-cast&lt;/loc&gt;&lt;/url&gt;</pre>
+
+<h2>4 · Structured data (homepage)</h2>
+<pre>&lt;script type="application/ld+json"&gt;
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"POPCORN",
+ "url":"https://popcornstudio.ai","applicationCategory":"MultimediaApplication","operatingSystem":"Web",
+ "description":"AI video production studio with Arabic dialect lip sync, 18 video and image models and consistent AI characters.",
+ "inLanguage":["en","ar"],
+ "publisher":{"@type":"Organization","name":"POPCORN FILMS FZ-LLC","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"}},
+ "offers":[{"@type":"Offer","name":"Original","price":"14.99","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Salted","price":"38","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Butter","price":"98","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Caramel","price":"199","priceCurrency":"USD"},
+  {"@type":"Offer","name":"Truffle","price":"325","priceCurrency":"USD"}]}
+&lt;/script&gt;</pre>
+
+<h2>5 · /llms.txt draft</h2>
+<pre># POPCORN
+&gt; AI video production studio from Dubai. Generate cinematic video, UGC ads and podcasts with 18 models
+&gt; (Seedance 2.5, Kling 3, Wan 3.0, Gemini Omni, Nano Banana 2) and lip sync in Arabic dialects and MSA.
+
+## Studios
+- [Lip Sync](https://popcornstudio.ai/studios/video/lip-sync): any person in a clip speaks your script in your Arabic dialect
+- [Video Studio](https://popcornstudio.ai/studios/video): 11 camera looks, 10 lenses, 35 camera moves
+- [Podcast Studio](https://popcornstudio.ai/studios/video/podcast): full video podcast episodes from a script
+- [Star Cast](https://popcornstudio.ai/studios/image/star-cast): one consistent AI character across every tool
+- [Storyboard](https://popcornstudio.ai/studios/image/storyboard): idea to shot-by-shot storyboard
+
+## Pricing
+- Plans from $14.99/mo (Original) to $325/mo (Truffle); Enterprise $715/mo for 6 seats. Billed in USD.
+
+## Guides
+- [How to make UGC ads with AI](https://popcornstudio.ai/blog/how-to-make-ugc-ads-with-ai)
+- [Best AI video ad generators](https://popcornstudio.ai/blog/best-ai-video-ad-generators)
+- [Snapchat ads cost in Saudi Arabia](https://popcornstudio.ai/blog/snapchat-ads-cost-saudi-arabia)</pre>
+
+<h2>How I checked</h2>
+<p><small>Fetched each <code>/studios/*</code> URL linked from the homepage on 5 Dec 2026 and read the served &lt;title&gt;, meta description, canonical and JSON-LD; read <code>/sitemap.xml</code> and <code>/robots.txt</code>; requested <code>/llms.txt</code> and <code>/ar</code>. Nothing was scanned or logged into.</small></p>
+<p>Made by <b>Dhruv Paleja</b>: 5 years building web apps (Next.js, NestJS), 2 years SEO, 2 years video editing. <a href="https://dhruvpaleja.vercel.app" style="color:var(--orange)">dhruvpaleja.vercel.app</a></p>
+</div>
+<footer>Unsolicited concept by Dhruv Paleja, not affiliated with POPCORN (POPCORN FILMS FZ-LLC). Brand colours used for illustration only.</footer>
+</body></html>
